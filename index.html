@@ -4,15 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MindLOOM by DCM — Learn as I learn. Grow as I grow.</title>
-<meta name="description" content="MindLOOM by DCM — a community for reshaping minds through collective growth. Growth insights, books, films and community, shared out loud.">
+<meta name="description" content="MindLOOM by DCM — a community for reshaping minds through collective growth. Growth insights, books, habits and community, shared out loud on WhatsApp Status.">
 <meta name="theme-color" content="#071C5C">
 <meta property="og:type" content="website">
 <meta property="og:title" content="MindLOOM by DCM — Learn as I learn. Grow as I grow.">
-<meta property="og:description" content="Growth demands the right environment. Step into the circle: insights, books, films and community.">
+<meta property="og:description" content="Growth demands the right environment. Step into the circle: insights, books, habits, reflection and community.">
 <meta property="og:url" content="https://mindloom-sand.vercel.app/">
 <meta property="og:image" content="https://mindloom-sand.vercel.app/images/og-image.svg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071C5C'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial' font-size='34' font-weight='900' fill='white'%3EM%3Ctspan fill='%23FBBF24'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="apple-touch-icon" href="images/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700;1,800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -67,8 +68,9 @@ html{scroll-behavior:auto}
 .nav{position:fixed;inset:0 0 auto;z-index:100;background:var(--nav);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
 .nav-in{max-width:1220px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:28px}
 .logo{display:flex;align-items:center;gap:11px;font-weight:900;font-size:1.28rem;letter-spacing:-.03em;margin-right:auto}
-.logo-badge{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#071C5C,#1642C8 60%,#2F78F0);color:#fff;font-size:1.35rem;box-shadow:0 10px 24px rgba(22,66,200,.35)}
-.logo-badge i{color:var(--gold);font-style:normal}
+.logo-img{width:48px;height:48px;border-radius:15px;box-shadow:0 10px 24px rgba(22,66,200,.35);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.logo:hover .logo-img{transform:rotate(-6deg) scale(1.06)}
+.foot .logo-img{width:56px;height:56px;border-radius:17px}
 .logo small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--muted);font-weight:800}
 .nav-links{display:flex;gap:26px;align-items:center}
 .nav-links a{font-weight:800;font-size:.95rem;color:var(--body);position:relative;padding:6px 0}
@@ -97,9 +99,9 @@ html{scroll-behavior:auto}
 .dot-live{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(18,185,129,.5);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(18,185,129,0)}100%{box-shadow:0 0 0 0 rgba(18,185,129,0)}}
 .hero-visual{position:relative}
-.hero-frame{border-radius:36px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);transform:rotate(1.2deg);transition:transform .5s cubic-bezier(.22,1,.36,1)}
-.hero-visual:hover .hero-frame{transform:rotate(0) scale(1.015)}
-.hero-frame img{width:100%;height:auto}
+.hero-panel{border-radius:36px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);transform:rotate(1.2deg);transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.hero-visual:hover .hero-panel{transform:rotate(0) scale(1.015)}
+.hero-panel img{width:100%;height:auto}
 .float-card{position:absolute;display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 18px;box-shadow:var(--shadow-lg);font-weight:900;font-size:.92rem;animation:floaty 5s ease-in-out infinite}
 .float-card small{display:block;color:var(--muted);font-weight:700;font-size:.78rem}
 .float-card .ic{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;font-size:1.25rem;color:#fff;flex:none}
@@ -110,11 +112,38 @@ html{scroll-behavior:auto}
 .stat:hover{transform:translateY(-5px)}
 .stat b{font-size:2rem;font-weight:900;letter-spacing:-.03em;display:block;background:linear-gradient(120deg,var(--blue),var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat span{color:var(--muted);font-weight:800;font-size:.86rem;letter-spacing:.04em;text-transform:uppercase}
-/* marquee */
-.marquee{background:linear-gradient(90deg,#071C5C,#1642C8,#2F78F0,#1642C8,#071C5C);color:#fff;overflow:hidden;padding:16px 0;transform:rotate(-.6deg) scale(1.02);box-shadow:var(--shadow-lg)}
-.marquee-track{display:flex;gap:44px;width:max-content;animation:scrollx 26s linear infinite;font-family:'JetBrains Mono',monospace;font-weight:700;letter-spacing:.12em;font-size:.92rem;white-space:nowrap}
-.marquee-track i{color:var(--gold);font-style:normal}
-@keyframes scrollx{to{transform:translateX(-50%)}}
+/* marquee — full-bleed, edge to edge, seamless infinite loop */
+.marquee{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);color:#fff;overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+.marquee-row{overflow:hidden;padding:15px 0;background:linear-gradient(90deg,#071C5C,#1642C8,#2F78F0,#1642C8,#071C5C)}
+.marquee-row.alt{background:linear-gradient(90deg,#0B2A8A,#2F78F0,#1642C8,#071C5C);padding:11px 0;border-top:1px solid rgba(255,255,255,.22)}
+.marquee-track{display:flex;width:max-content;will-change:transform;animation:marquee-left 30s linear infinite;font-family:'JetBrains Mono',monospace;font-weight:700;letter-spacing:.14em;font-size:1rem;white-space:nowrap}
+.marquee-row.alt .marquee-track{animation:marquee-right 38s linear infinite;font-size:.84rem;opacity:.92}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-seq{display:flex;align-items:center;gap:48px;padding-right:48px;flex:none}
+.marquee-seq i{color:var(--gold);font-style:normal}
+@keyframes marquee-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes marquee-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.marquee-track{animation:none!important}}
+/* manifesto / rhythm / values */
+.banner-img{border-radius:32px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);margin:34px 0}
+.banner-img img{width:100%}
+.prose{columns:2;column-gap:44px;color:var(--body);font-weight:600;font-size:1.05rem}
+.prose p{margin-bottom:18px;break-inside:avoid}
+.prose strong{color:var(--ink)}
+.rhythm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rhythm{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
+.rhythm:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.rhythm .day{font-family:'JetBrains Mono',monospace;font-size:.76rem;font-weight:700;letter-spacing:.14em;color:var(--sky)}
+.rhythm h3{font-size:1.3rem;margin:10px 0}
+.rhythm p{color:var(--body);font-weight:600}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.value{border-radius:28px;padding:32px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.value .vic{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;font-size:1.5rem;color:#fff;margin-bottom:18px}
+.value h3{font-size:1.3rem;margin-bottom:10px}
+.value p{color:var(--body);font-weight:600}
+.book-note{margin-top:26px;text-align:center;color:var(--muted);font-weight:700}
+@media(max-width:1020px){.rhythm-grid,.values-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.prose{columns:1}.rhythm-grid,.values-grid{grid-template-columns:1fr}}
 /* terminal + about */
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
 .terminal{background:var(--term);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.12)}
@@ -269,9 +298,9 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <body>
 <header class="nav">
 <div class="nav-in">
-<a class="logo" href="#top" aria-label="MindLOOM home"><span class="logo-badge">M<i>.</i></span><span>MindLOOM<small>BY DCM</small></span></a>
+<a class="logo" href="#top" aria-label="MindLOOM home"><img class="logo-img" src="images/logo.svg" alt="MindLOOM logo — a woven M" width="48" height="48"><span>MindLOOM<small>BY DCM</small></span></a>
 <nav class="nav-links" aria-label="Main">
-<a href="#about">About</a><a href="#slides">Slides</a><a href="#templates">Templates</a><a href="#photos">Gallery</a><a href="#media">Books &amp; Films</a><a href="#voice">Voice</a><a href="#faq">FAQ</a>
+<a href="#about">About</a><a href="#manifesto">Manifesto</a><a href="#slides">Slides</a><a href="#templates">Templates</a><a href="#photos">Gallery</a><a href="#media">Library</a><a href="#voice">Voice</a><a href="#faq">FAQ</a>
 </nav>
 <button class="theme-btn" id="theme-toggle" aria-label="Toggle dark / light theme">
 <svg id="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -288,7 +317,7 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <div class="reveal in">
 <span class="kicker">// Initialize — MindLOOM by DCM</span>
 <h1>Growth demands<br><em>the right</em><br><span class="hl">environment.</span></h1>
-<p>A community designed for those who want more. We provide the right circle, right knowledge and right actions to take to begin your growth journey.</p>
+<p>A community designed for those who want more from their mind, their habits and their days. MindLOOM weaves together the right circle, the right knowledge and the right small actions — shared out loud, one honest idea at a time, so your growth journey finally has an environment that pulls you forward instead of holding you back.</p>
 <div class="hero-cta">
 <a class="btn btn-primary" href="#join">Step into the circle
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
@@ -301,9 +330,9 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 </div>
 </div>
 <div class="hero-visual reveal in">
-<div class="hero-frame"><img src="images/hero-loom.svg" alt="The MindLOOM community woven together — insights, books, films and community" width="1200" height="950"></div>
+<div class="hero-panel"><img src="images/hero-loom.svg" alt="The MindLOOM community woven together — insights, books, habits and community" width="1200" height="950"></div>
 <div class="float-card fc1"><span class="ic" style="background:linear-gradient(135deg,#F59E0B,#FBBF24)">✦</span><span>Learn out loud<small>one idea at a time</small></span></div>
-<div class="float-card fc2"><span class="ic" style="background:linear-gradient(135deg,#1642C8,#2F78F0)">M.</span><span>Grow together<small>as I learn, as I grow</small></span></div>
+<div class="float-card fc2"><span class="ic" style="background:linear-gradient(135deg,#1642C8,#2F78F0)">M.</span><span>Grow together<small>learn as I learn · grow as I grow</small></span></div>
 </div>
 </div>
 <div class="stats reveal">
@@ -315,14 +344,17 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 </div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee-track"></div></div>
+<div class="marquee" aria-hidden="true">
+<div class="marquee-row"><div class="marquee-track" id="marquee-track"></div></div>
+<div class="marquee-row alt"><div class="marquee-track" id="marquee-track-2"></div></div>
+</div>
 
 <section class="section" id="about">
 <div class="wrap">
 <div class="head reveal">
 <span class="kicker">// 01 About</span>
 <h2>A loom for minds.</h2>
-<p class="lede">MindLOOM exists to reshape minds through collective growth. We do not teach from above. We learn out loud, together, so every person's progress makes the next person's easier.</p>
+<p class="lede">MindLOOM exists to reshape minds through collective growth. We do not teach from above, and nobody here pretends to have arrived. We learn out loud, together — sharing what we are reading, what we are practising and what we are still figuring out — so every person's progress makes the next person's easier.</p>
 </div>
 <div class="about-grid">
 <div class="terminal reveal" aria-label="The MindLOOM idea in code">
@@ -339,14 +371,59 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <article class="vm-card reveal">
 <img src="images/vision.svg" alt="Vision artwork — a compass star over the community" loading="lazy">
 <div><span class="kicker">// Vision</span><h3>Where we are going</h3>
-<p>A community where every person's growth makes everyone else's growth easier. We learn in the open, not from above.</p></div>
+<p>A community where every person's growth makes everyone else's growth easier. We learn in the open, not from above — a circle where a beginner's question and a veteran's lesson carry the same weight, because both move the fabric forward.</p></div>
 </article>
 <article class="vm-card reveal">
 <img src="images/mission.svg" alt="Mission artwork — a growing plant tended by the community" loading="lazy">
 <div><span class="kicker">// Mission</span><h3>What we do</h3>
-<p>To reshape minds through collective growth — one idea, one story, one conversation at a time.</p></div>
+<p>To reshape minds through collective growth — one idea, one story, one conversation at a time. Daily insights, books worth your attention, habits worth repeating and honest reflection, delivered where you already are: your WhatsApp Status.</p></div>
 </article>
 </div>
+</div>
+</div>
+</section>
+
+<section class="section" id="manifesto" style="padding-top:20px">
+<div class="wrap">
+<div class="head reveal">
+<span class="kicker">// The Manifesto</span>
+<h2>Why a loom? Because nobody grows alone.</h2>
+<p class="lede">A single thread is easy to snap. Woven together, threads become fabric — strong, warm and useful. That is the whole idea behind MindLOOM.</p>
+</div>
+<div class="banner-img reveal"><img src="images/manifesto.svg" alt="The MindLOOM community woven together, learning out loud" loading="lazy"></div>
+<div class="prose reveal">
+<p><strong>Environment beats willpower.</strong> Most people do not fail because they are lazy. They fail because everything around them — the feed they scroll, the conversations they sit in, the standards they absorb — quietly pulls them back to who they used to be. MindLOOM exists to change the environment: a daily stream of ideas that raise your standard instead of lowering it.</p>
+<p><strong>We learn out loud.</strong> In the Loom, nobody performs expertise. The founder shares what he is learning as he learns it — the book on the table, the habit being tested, the mistake that taught the lesson. When learning is public, it becomes contagious: your question gives someone else permission to ask theirs.</p>
+<p><strong>Small is not weak.</strong> We believe in the compounding power of tiny, repeated things: one slide, one page, one honest reflection, one 2-minute habit. Repeated daily, small thoughts become the mind you live in. We would rather help you do something small every day than something dramatic once.</p>
+<p><strong>Credit where it is due.</strong> Every book, author and source is named. We stand on the shoulders of thinkers who did the work first, and we say so. Original cover artwork on this site is our own; the ideas inside the books belong to their authors, and we point you to them.</p>
+<p><strong>Warmth is a strategy.</strong> Growth that shames you does not last. The Loom is encouraging without being soft, honest without being harsh, and grounded without being dull. Bring your questions, your pace and your background — there is a strand here with your name on it.</p>
+<p><strong>One circle, many strands.</strong> Insights to think with. Books to deepen you. Habits to anchor your days. Reflection to keep you honest. Community to remind you that you are not doing this alone. Four strands, one fabric, and a standing invitation: step into the circle.</p>
+</div>
+
+<div class="head reveal" style="margin-top:84px">
+<span class="kicker">// Weekly Rhythm</span>
+<h2>What a week in the Loom looks like.</h2>
+<p class="lede">No noise, no spam, no pressure to perform. A simple weekly rhythm you can actually keep — shared on WhatsApp Status, where your attention already is.</p>
+</div>
+<div class="banner-img reveal"><img src="images/weekly-rhythm.svg" alt="A week in the Loom — Monday to Sunday rhythm" loading="lazy"></div>
+<div class="rhythm-grid">
+<article class="rhythm reveal"><span class="day">START OF WEEK</span><h3>Set the strand</h3><p>We open the week with one clear idea and one small action. Not ten goals — one strand to pull on, so the week has a direction before it has a chance to drift.</p></article>
+<article class="rhythm reveal"><span class="day">MIDWEEK</span><h3>Deepen the mind</h3><p>A book, a chapter, a passage worth sitting with. We share what we are reading, credit the author, and pull out the one line you can carry into your day.</p></article>
+<article class="rhythm reveal"><span class="day">EVERY DAY</span><h3>Small and daily</h3><p>Short insights and habit reminders — the tiny repetitions that quietly rewire a life. Two minutes counts. Showing up counts more.</p></article>
+<article class="rhythm reveal"><span class="day">REFLECTION</span><h3>Pause and look back</h3><p>A quiet moment to ask: what did this week teach me? Reflection turns experience into wisdom instead of just memories.</p></article>
+<article class="rhythm reveal"><span class="day">COMMUNITY</span><h3>Reply and connect</h3><p>Every post invites a reply. Questions, wins, struggles, recommendations — the conversation is where the weaving actually happens.</p></article>
+<article class="rhythm reveal"><span class="day">WEEKEND</span><h3>Rest and reset</h3><p>Growth includes rest. We close the week grateful, review the strand we pulled, and choose the next one with a clear head.</p></article>
+</div>
+
+<div class="head reveal" style="margin-top:84px">
+<span class="kicker">// Our Values</span>
+<h2>Three values hold the fabric together.</h2>
+</div>
+<div class="banner-img reveal"><img src="images/values.svg" alt="MindLOOM values — curiosity, honesty and consistency" loading="lazy"></div>
+<div class="values-grid">
+<article class="value reveal"><div class="vic" style="background:linear-gradient(135deg,#DB2777,#F472B6)">?</div><h3>Curiosity</h3><p>We ask better questions. A curious mind stays young, stays humble and keeps finding doors where others only see walls.</p></article>
+<article class="value reveal"><div class="vic" style="background:linear-gradient(135deg,#1642C8,#2F78F0)">✓</div><h3>Honesty</h3><p>We say what is true, credit who taught us, and admit what we do not know yet. No hype, no pretending, no borrowed glory.</p></article>
+<article class="value reveal"><div class="vic" style="background:linear-gradient(135deg,#059669,#12B981)">↻</div><h3>Consistency</h3><p>We show up small and daily. Motivation starts the journey, but consistency is what weaves it into a life.</p></article>
 </div>
 </div>
 </section>
@@ -368,17 +445,17 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <div class="head reveal">
 <span class="kicker">// 03 Templates</span>
 <h2>The four templates.</h2>
-<p class="lede">Every MindLOOM slide starts from one of four frames. Same bones, different strand — now with their own artwork.</p>
+<p class="lede">Every MindLOOM slide starts from one of four templates. Same bones, different strand — each with its own artwork, colour and job to do in your day.</p>
 </div>
 <div class="tpl-grid">
 <article class="tpl reveal"><div class="ph"><img src="images/template-insight.svg" alt="Insight template artwork — one idea, carry it all day" loading="lazy"></div>
-<div class="tpl-body"><span class="tag" style="background:#D97706">INSIGHT</span><h3>Insight</h3><p>Hook, idea, example, action — a short, grounded thought you can carry into the day.</p></div></article>
+<div class="tpl-body"><span class="tag" style="background:#D97706">INSIGHT</span><h3>Insight</h3><p>Hook, idea, example, action. A short, grounded thought designed to stop your scroll, shift your thinking and give you one thing to do before the day ends.</p></div></article>
 <article class="tpl reveal"><div class="ph"><img src="images/template-book.svg" alt="Book template artwork — books that shape the mind" loading="lazy"></div>
-<div class="tpl-body"><span class="tag" style="background:#DB2777">BOOK</span><h3>Book</h3><p>Reads that shape thinking — curated, credited, always.</p></div></article>
-<article class="tpl reveal"><div class="ph"><img src="images/template-lens.svg" alt="M. Lens template artwork — frames that made us pause" loading="lazy"></div>
-<div class="tpl-body"><span class="tag" style="background:#059669">M. LENS</span><h3>M. Lens</h3><p>Films chosen for how they reshape the way you see.</p></div></article>
+<div class="tpl-body"><span class="tag" style="background:#DB2777">BOOK</span><h3>Book</h3><p>Reads that shape thinking — curated, credited, always. The book, the author, the idea that matters and the one line to try this week.</p></div></article>
+<article class="tpl reveal"><div class="ph"><img src="images/template-reflection.svg" alt="Reflection template artwork — pause, look back, grow forward" loading="lazy"></div>
+<div class="tpl-body"><span class="tag" style="background:#059669">REFLECTION</span><h3>Reflection</h3><p>A quiet minute with your own mind. Pause, look back at the day or the week, and name the lesson before it slips away.</p></div></article>
 <article class="tpl reveal"><div class="ph"><img src="images/template-community.svg" alt="Community template artwork — grow together, out loud" loading="lazy"></div>
-<div class="tpl-body"><span class="tag" style="background:#1642C8">COMMUNITY</span><h3>Community</h3><p>The activity, the questions, the growth happening together.</p></div></article>
+<div class="tpl-body"><span class="tag" style="background:#1642C8">COMMUNITY</span><h3>Community</h3><p>The activity, the questions, the wins and the growth happening together. Proof that nobody in the Loom is weaving alone.</p></div></article>
 </div>
 </div>
 </section>
@@ -388,7 +465,7 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <div class="head reveal">
 <span class="kicker">// 04 Community</span>
 <h2>In the open.</h2>
-<p class="lede">Growth is shared. Here is the community, the books on the table, the frames that made us pause.</p>
+<p class="lede">Growth is shared. Here is the community learning out loud, the books on the table, the notes from the circle and the small daily habits that hold it all together.</p>
 </div>
 <div class="masonry" id="gallery"></div>
 </div>
@@ -398,10 +475,10 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <div class="wrap">
 <div class="head reveal">
 <span class="kicker">// 05 Library</span>
-<h2>Books and films that shape the mind.</h2>
-<p class="lede">Curated, credited, and picked for how they shift the way you see.</p>
+<h2>Books that shape the mind.</h2>
+<p class="lede">Curated, credited, and picked for how they shift the way you think, work and grow. Every author is named, every idea is pointed back to its source, and every book comes with one line you can actually try.</p>
 </div>
-<div class="lib-banner reveal"><img src="images/library-banner.svg" alt="The MindLOOM library — shelves of books and films" loading="lazy"></div>
+<div class="lib-banner reveal"><img src="images/library-banner.svg" alt="The MindLOOM library — shelves of books that shape the mind" loading="lazy"></div>
 <div class="media-grid">
 <article class="media-card reveal">
 <img src="images/book-atomic-habits.svg" alt="Original cover artwork for Atomic Habits — 1% better every day" loading="lazy">
@@ -418,20 +495,49 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 </div>
 </article>
 <article class="media-card reveal">
-<img src="images/film-arrival.svg" alt="Original poster artwork for Arrival — a circular language ring" loading="lazy">
+<img src="images/book-deep-work.svg" alt="Original cover artwork for Deep Work — focus in a distracted world" loading="lazy">
 <div class="media-body">
-<span class="tag" style="background:#1642C8">FILM</span>
-<h3>Arrival</h3>
-<p class="author">Denis Villeneuve</p>
+<span class="tag" style="background:#1642C8">BOOK</span>
+<h3>Deep Work</h3>
+<p class="author">Cal Newport</p>
 <ul>
-<li>Language reshapes how the mind meets time.</li>
-<li>Understanding the other is the whole game.</li>
-<li>Fear is often a story we tell before the facts arrive.</li>
+<li>Focus is a skill, and like every skill it can be trained.</li>
+<li>Distraction is expensive; depth is where the value hides.</li>
+<li>Your attention is your life — spend it on purpose.</li>
 </ul>
-<p class="try">One line to try: before reacting, ask what story you're assuming.</p>
+<p class="try">One line to try: protect one distraction-free hour tomorrow and guard it like an appointment.</p>
+</div>
+</article>
+<article class="media-card reveal">
+<img src="images/book-mindset.svg" alt="Original cover artwork for Mindset — a growing plant for a growth mindset" loading="lazy">
+<div class="media-body">
+<span class="tag" style="background:#059669">BOOK</span>
+<h3>Mindset</h3>
+<p class="author">Carol S. Dweck</p>
+<ul>
+<li>Abilities are not fixed; they are grown through effort and strategy.</li>
+<li>Failure is information, not identity.</li>
+<li>The word "yet" can change how a whole life feels.</li>
+</ul>
+<p class="try">One line to try: add "yet" to the next hard thing you say you cannot do.</p>
+</div>
+</article>
+<article class="media-card reveal">
+<img src="images/book-alchemist.svg" alt="Original cover artwork for The Alchemist — a journey toward the sun" loading="lazy">
+<div class="media-body">
+<span class="tag" style="background:#DB2777">BOOK</span>
+<h3>The Alchemist</h3>
+<p class="author">Paulo Coelho</p>
+<ul>
+<li>A personal legend is worth the discomfort of the journey.</li>
+<li>The obstacles are part of the teaching, not a detour from it.</li>
+<li>Listen to your heart; it knows the way home.</li>
+</ul>
+<p class="try">One line to try: name the dream you keep postponing, then take its smallest next step.</p>
 </div>
 </article>
 </div>
+<p class="book-note reveal">Cover artwork above is original MindLOOM art inspired by each book's themes. The books and their ideas belong to their authors — go read them, and tell us what they taught you.</p>
 </div>
 </section>
 
@@ -440,13 +546,13 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <div class="head center reveal">
 <span class="kicker">// 06 Pillars</span>
 <h2>Four strands, one fabric.</h2>
-<p class="lede">Growth insights. Movies that shape the mind. Books. Community activity.</p>
+<p class="lede">Growth insights to think with. Habits to anchor your days. Books to deepen you. Community to walk with you. Four strands, woven into one fabric.</p>
 </div>
 <div class="pillar-grid">
-<article class="pillar reveal"><img src="images/pillar-insights.svg" alt="Insights pillar artwork" loading="lazy"><div><span class="kicker">// 01</span><h3>Insights</h3><p>Short, grounded thoughts you can carry into the day.</p></div></article>
-<article class="pillar reveal"><img src="images/pillar-movies.svg" alt="Movies pillar artwork" loading="lazy"><div><span class="kicker">// 02</span><h3>Movies</h3><p>Films chosen for how they reshape the way you see.</p></div></article>
-<article class="pillar reveal"><img src="images/pillar-books.svg" alt="Books pillar artwork" loading="lazy"><div><span class="kicker">// 03</span><h3>Books</h3><p>Reads that shape thinking — credited, always.</p></div></article>
-<article class="pillar reveal"><img src="images/pillar-community.svg" alt="Community pillar artwork" loading="lazy"><div><span class="kicker">// 04</span><h3>Community</h3><p>The activity, the questions, the growth happening together.</p></div></article>
+<article class="pillar reveal"><img src="images/pillar-insights.svg" alt="Insights pillar artwork" loading="lazy"><div><span class="kicker">// 01</span><h3>Insights</h3><p>Short, grounded thoughts you can carry into the day — one idea at a time, with an example and an action attached.</p></div></article>
+<article class="pillar reveal"><img src="images/pillar-habits.svg" alt="Habits pillar artwork — small daily habits tracked day by day" loading="lazy"><div><span class="kicker">// 02</span><h3>Habits</h3><p>Small, daily repetitions that compound. Two-minute actions, honest tracking and an environment that makes the right thing easy.</p></div></article>
+<article class="pillar reveal"><img src="images/pillar-books.svg" alt="Books pillar artwork" loading="lazy"><div><span class="kicker">// 03</span><h3>Books</h3><p>Reads that shape thinking — curated, credited, always. We pull out the idea that matters and the line worth trying.</p></div></article>
+<article class="pillar reveal"><img src="images/pillar-community.svg" alt="Community pillar artwork" loading="lazy"><div><span class="kicker">// 04</span><h3>Community</h3><p>The activity, the questions, the wins and the growth happening together — because nobody weaves a life alone.</p></div></article>
 </div>
 </div>
 </section>
@@ -456,14 +562,14 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <div class="head reveal">
 <span class="kicker">// 07 Voice</span>
 <h2>How MindLOOM sounds.</h2>
-<p class="lede">Thoughtful. Warm. Clear. Encouraging. Grounded.</p>
+<p class="lede">Thoughtful. Warm. Clear. Encouraging. Grounded. The way MindLOOM speaks is part of the environment we are building — words that raise your standard without ever talking down to you.</p>
 </div>
 <div class="voice-grid">
 <div class="voice do reveal"><h3>DO</h3><ul>
 <li>Short sentences. One idea at a time.</li>
 <li>Speak as a fellow learner: I, we, you.</li>
 <li>Ask a question that invites a reply.</li>
-<li>Credit every book, film and source.</li>
+<li>Credit every book, author and source.</li>
 <li>Light local flavour only when it feels natural.</li>
 </ul></div>
 <div class="voice avoid reveal"><h3>AVOID</h3><ul>
@@ -488,9 +594,9 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <h2>Three steps. No noise.</h2>
 </div>
 <div class="steps">
-<article class="step reveal"><div class="num">01</div><h3>Join the Loom</h3><p>Tell us your name and what you want to grow in. It takes under a minute.</p></article>
-<article class="step reveal"><div class="num">02</div><h3>Say hi on WhatsApp</h3><p>Your message is ready to send, so you only tap once.</p></article>
-<article class="step reveal"><div class="num">03</div><h3>Grow together</h3><p>Learn alongside the community, share what you pick up, and keep going.</p></article>
+<article class="step reveal"><div class="num">01</div><h3>Join the Loom</h3><p>Tell us your name and what you want to grow in — mindset, habits, skills, career or something else entirely. It takes under a minute, and it helps us welcome you properly.</p></article>
+<article class="step reveal"><div class="num">02</div><h3>Say hi on WhatsApp</h3><p>We open WhatsApp with your message already written, so you only tap send once. No forms to chase, no account to create, no noise.</p></article>
+<article class="step reveal"><div class="num">03</div><h3>Grow together</h3><p>Learn alongside the community on WhatsApp Status, reply when something lands, share what you pick up, and keep going — small and daily.</p></article>
 </div>
 </div>
 </section>
@@ -500,7 +606,7 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <div class="head reveal">
 <span class="kicker">// Join_the_loom</span>
 <h2>Tell us who you are.</h2>
-<p class="lede">Fill this in and we will open WhatsApp with your message ready. Just tap send to say hi.</p>
+<p class="lede">Your environment is either weaving you forward or pulling you back — choose the one that grows you. Fill this in and we will open WhatsApp with your message ready. Just tap send to say hi, and step into the circle.</p>
 </div>
 <div class="join-grid">
 <div class="join-visual reveal"><img src="images/join-loom.svg" alt="Joining MindLOOM from your phone in under a minute" loading="lazy"></div>
@@ -546,11 +652,11 @@ footer{border-top:1px solid var(--line);background:var(--nav);backdrop-filter:bl
 <div class="wrap">
 <div class="foot">
 <div>
-<a class="logo" href="#top"><span class="logo-badge">M<i>.</i></span><span>MindLOOM<small>BY DCM</small></span></a>
-<p>Learn as I learn. Grow as I grow. A platform for reshaping minds through collective growth.</p>
+<a class="logo" href="#top"><img class="logo-img" src="images/logo.svg" alt="MindLOOM logo — a woven M" width="56" height="56"><span>MindLOOM<small>BY DCM</small></span></a>
+<p>Learn as I learn. Grow as I grow. A platform for reshaping minds through collective growth — insights, books, habits, reflection and community, woven together out loud.</p>
 </div>
 <nav aria-label="Footer">
-<a href="#about">About</a><a href="#slides">Slides</a><a href="#templates">Templates</a><a href="#media">Books &amp; Films</a><a href="#join">Join</a><a href="#faq">FAQ</a>
+<a href="#about">About</a><a href="#manifesto">Manifesto</a><a href="#slides">Slides</a><a href="#templates">Templates</a><a href="#media">Library</a><a href="#join">Join</a><a href="#faq">FAQ</a>
 </nav>
 </div>
 <div class="foot-base">
@@ -582,9 +688,12 @@ document.getElementById('theme-toggle').addEventListener('click',function(){
 });
 
 /* marquee */
-var words=['LEARN AS I LEARN','GROW AS I GROW','ONE IDEA AT A TIME','BOOKS THAT SHAPE THE MIND','FRAMES THAT MADE US PAUSE','SMALL AND DAILY','STEP INTO THE CIRCLE'];
-var seq=words.map(function(w){return '<span>'+w+'</span><i>✦</i>';}).join('');
-document.getElementById('marquee-track').innerHTML=seq+seq;
+function fillMarquee(id,words){
+  var seq='<div class="marquee-seq">'+words.map(function(w){return '<span>'+w+'</span><i>✦</i>';}).join('')+'</div>';
+  document.getElementById(id).innerHTML=seq+seq;
+}
+fillMarquee('marquee-track',['LEARN AS I LEARN','GROW AS I GROW','ONE IDEA AT A TIME','BOOKS THAT SHAPE THE MIND','SMALL AND DAILY','STEP INTO THE CIRCLE','GROW TOGETHER']);
+fillMarquee('marquee-track-2',['MINDSET','HABITS','BOOKS','REFLECTION','COMMUNITY','CURIOSITY','HONESTY','CONSISTENCY']);
 
 /* slides */
 var slideData=[
@@ -631,10 +740,11 @@ window.addEventListener('load',function(){goTo(2);});
 var photos=[
  ['images/photo-1.svg','Community learning out loud together','// Learning out loud'],
  ['images/photo-2.svg','Books that shape the mind','// Books that shape the mind'],
- ['images/photo-3.svg','Film frames that made us pause','// Frames that made us pause'],
+ ['images/gallery-notes.svg','Notes from the circle — lessons written down together','// Notes from the circle'],
  ['images/photo-4.svg','One conversation at a time','// One conversation at a time'],
  ['images/photo-5.svg','Small daily habits, tracked day by day','// Small and daily'],
- ['images/photo-6.svg','Growing together like a tended plant','// Grow together']
+ ['images/photo-6.svg','Growing together like a tended plant','// Grow together'],
+ ['images/gallery-reading.svg','The reading circle — books discussed together','// The reading circle']
 ];
 document.getElementById('gallery').innerHTML=photos.map(function(p){
   return '<figure class="m-item reveal"><img src="'+p[0]+'" alt="'+p[1]+'" loading="lazy"><figcaption>'+p[2]+'</figcaption></figure>';
@@ -643,9 +753,13 @@ document.getElementById('gallery').innerHTML=photos.map(function(p){
 /* faq */
 var faqs=[
  ['What exactly is MindLOOM?','MindLOOM is a platform for reshaping minds through collective growth. We do not teach from above. We learn in the open, and everyone who joins grows with us.'],
- ['Where does this happen?','Our primary channel is WhatsApp Status. We share growth insights, movies, books, and community activity directly where your attention already is.'],
+ ['Where does this happen?','Our primary channel is WhatsApp Status. We share growth insights, books, habits, reflection prompts and community activity directly where your attention already is — no new app to download and no feed to fight.'],
  ['Do I need to pay to join?','No. Stepping into the circle is free. Just click the join button and send us a message on WhatsApp to get started.'],
- ['Can I contribute?','Yes! Every post invites a reply. Bring your questions, your pace and your background. We celebrate learning out loud together.']
+ ['Can I contribute?','Yes! Every post invites a reply. Bring your questions, your pace and your background. Recommend a book, share a win, or tell us what a slide made you think. We celebrate learning out loud together.'],
+ ['What will I actually receive each week?','A simple rhythm: an idea to start the week, a book worth your attention midweek, small daily insights and habit reminders, a reflection prompt, and community conversation throughout. No noise and no spam — just strands worth pulling.'],
+ ['I am a complete beginner. Is this for me?','Especially for you. MindLOOM is built by a fellow learner, not a guru on a stage. Start where you are, take the smallest step, and let the circle carry some of the weight while your habits form.'],
+ ['Do I need to read whole books to keep up?','No. We pull out the idea that matters and one line to try, and we always credit the author so you can go deeper when you are ready. A page a day still compounds.'],
+ ['How much time does it take each day?','Minutes, not hours. Read the slide, sit with the idea, take the small action. The Loom is designed for real life — small and daily beats dramatic and rare.']
 ];
 var faqList=document.getElementById('faq-list');
 faqs.forEach(function(q){

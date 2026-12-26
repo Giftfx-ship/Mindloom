@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071C5C"/><stop offset="1" stop-color="#2F78F0"/></linearGradient></defs>
+<rect x="10" y="10" width="240" height="240" rx="56" fill="url(#bg)"/>
+<path d="M62 198 V74 L130 150 L198 74 V198" fill="none" stroke="#FFFFFF" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="216" cy="198" r="16" fill="#FBBF24"/>
+<text x="292" y="132" font-family="Nunito,Arial,sans-serif" font-size="86" font-weight="900" letter-spacing="-3" fill="#071C5C">MindLOOM</text>
+<text x="296" y="192" font-family="JetBrains Mono,monospace" font-size="30" font-weight="700" letter-spacing="8" fill="#1642C8">BY DCM · GROW TOGETHER</text>
+</svg>
