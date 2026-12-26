@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F7FF"/><stop offset="1" stop-color="#DCE8FF"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#bg)"/><path d="M-80.0 180 C 200 0, 440 360, 880 100" fill="none" stroke="#2F78F0" stroke-width="10" stroke-linecap="round" opacity="0.32"/><path d="M-80.0 340 C 200 160, 440 520, 880 260" fill="none" stroke="#DCE8FF" stroke-width="10" stroke-linecap="round" opacity="0.32"/><path d="M-80.0 500 C 200 320, 440 680, 880 420" fill="none" stroke="#FBBF24" stroke-width="10" stroke-linecap="round" opacity="0.32"/><path d="M-80.0 660 C 200 480, 440 840, 880 580" fill="none" stroke="#F472B6" stroke-width="10" stroke-linecap="round" opacity="0.32"/><path d="M-80.0 820 C 200 640, 440 1000, 880 740" fill="none" stroke="#34D399" stroke-width="10" stroke-linecap="round" opacity="0.32"/><path d="M128 -50 C 32 350, 224 650, 88 1050" fill="none" stroke="#2F78F0" stroke-width="6" stroke-linecap="round" opacity="0.17600000000000002"/><path d="M264 -50 C 168 350, 360 650, 224 1050" fill="none" stroke="#DCE8FF" stroke-width="6" stroke-linecap="round" opacity="0.17600000000000002"/><path d="M400 -50 C 304 350, 496 650, 360 1050" fill="none" stroke="#FBBF24" stroke-width="6" stroke-linecap="round" opacity="0.17600000000000002"/><path d="M536 -50 C 440 350, 632 650, 496 1050" fill="none" stroke="#F472B6" stroke-width="6" stroke-linecap="round" opacity="0.17600000000000002"/><path d="M672 -50 C 576 350, 768 650, 632 1050" fill="none" stroke="#34D399" stroke-width="6" stroke-linecap="round" opacity="0.17600000000000002"/>
+<circle cx="672" cy="160" r="176" fill="#FBBF24" opacity=".55"/>
+<path d="M400 780 C400 610 390 500 400 360" fill="none" stroke="#34D399" stroke-width="24" stroke-linecap="round"/>
+<path d="M400 520 C300 520 235 450 225 350 C330 360 395 425 400 520" fill="#34D399"/>
+<path d="M402 430 C500 430 565 360 575 260 C470 270 405 335 402 430" fill="#2F78F0"/>
+<path d="M400 350 C350 270 365 190 400 130 C435 190 450 270 400 350" fill="#FBBF24"/>
+<path d="M275 780h250l-34 150H309z" fill="#071C5C"/>
+<g transform="translate(165 690) scale(0.95)">
+<circle cx="0" cy="-70" r="34" fill="#C68642"/><path d="M-36 -78 Q0 -122 36 -78 Q34 -104 0 -106 Q-34 -104 -36 -78" fill="#141414"/>
+<path d="M-52 90 Q-48 0 0 -28 Q48 0 52 90 Z" fill="#1642C8"/>
+<path d="M-48 18 Q-86 48 -78 92" fill="none" stroke="#C68642" stroke-width="18" stroke-linecap="round"/>
+<path d="M48 18 Q86 48 78 92" fill="none" stroke="#C68642" stroke-width="18" stroke-linecap="round"/></g><g transform="translate(635 690) scale(0.95)">
+<circle cx="0" cy="-70" r="34" fill="#5C3836"/><path d="M-36 -78 Q0 -122 36 -78 Q34 -104 0 -106 Q-34 -104 -36 -78" fill="#141414"/>
+<path d="M-52 90 Q-48 0 0 -28 Q48 0 52 90 Z" fill="#F472B6"/>
+<path d="M-48 18 Q-86 48 -78 92" fill="none" stroke="#5C3836" stroke-width="18" stroke-linecap="round"/>
+<path d="M48 18 Q86 48 78 92" fill="none" stroke="#5C3836" stroke-width="18" stroke-linecap="round"/></g>
+<rect x="36" y="896" width="560" height="68" rx="34" fill="#071C5C" opacity=".92"/>
+<text x="68" y="940" font-family="JetBrains Mono,monospace" font-size="27" font-weight="700" fill="#FFFFFF">// Grow together</text>
+<text x="42" y="82" font-family="Nunito,Arial,sans-serif" font-size="58" font-weight="900" fill="#071C5C">M<tspan fill="#2F78F0">.</tspan></text>
+</svg>
