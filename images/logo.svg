@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="MindLOOM M. monogram">
-<rect width="512" height="512" rx="112" fill="#1642C8"/>
-<path d="M118 372 V196 L238 318 L358 150 V372" fill="none" stroke="#FFFFFF" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="424" cy="372" r="31" fill="#FFFFFF"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071C5C"/><stop offset=".55" stop-color="#1642C8"/><stop offset="1" stop-color="#2F78F0"/></linearGradient></defs>
+<rect width="512" height="512" rx="116" fill="url(#g)"/>
+<path d="M112 378 V208 L232 326 L352 146 V378" fill="none" stroke="#FFFFFF" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="422" cy="378" r="30" fill="#FFFFFF"/>
 </svg>

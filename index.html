@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MindLOOM by DCM — Learn as I learn. Grow as I grow.</title>
 <meta name="description" content="MindLOOM by DCM is a community for people who grow better together. Fresh ideas, shared progress, and a circle that keeps you moving. All on WhatsApp.">
-<meta name="theme-color" content="#071C5C">
+<meta name="theme-color" id="theme-color" content="#071C5C">
+<meta name="color-scheme" content="dark light">
+<script>(function(){var t=null;try{t=localStorage.getItem('mindloom-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark'}document.documentElement.setAttribute('data-theme',t);var m=document.getElementById('theme-color');if(m)m.setAttribute('content',t==='light'?'#FFFFFF':'#071C5C')})();</script>
 <meta property="og:type" content="website">
 <meta property="og:title" content="MindLOOM by DCM — Learn as I learn. Grow as I grow.">
 <meta property="og:description" content="A community for people who grow better together — one clear idea every day on WhatsApp Status. Join the Loom.">
@@ -213,13 +215,95 @@ footer h4{font-size:.82rem;letter-spacing:.3em;text-transform:uppercase;color:va
 @media(max-width:820px){.section{padding:72px 0}.hero{padding:132px 0 64px}.hero-grid,.about-grid,.weekly-grid,.join-grid{grid-template-columns:1fr;gap:40px}.split-cards,.two-col,.steps{grid-template-columns:1fr}.values{grid-template-columns:repeat(2,1fr)}.gallery{columns:2}.book{grid-template-columns:140px 1fr}.quote,.cta{padding:44px 26px}.join-box{padding:32px 24px}.fab span{display:none}.fab{padding:16px;border-radius:50%}}
 @media(max-width:520px){.grid-4,.benefits{grid-template-columns:1fr}.deck{grid-template-columns:1fr 1fr;gap:16px}.values{grid-template-columns:1fr}.gallery{columns:1}.book{grid-template-columns:1fr}.book .photo{max-width:250px;margin:26px auto 0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}.foot-grid{grid-template-columns:1fr}.week-row{grid-template-columns:92px 1fr}.hero-proof{gap:18px}.wordmark{font-size:1.12rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}html{scroll-behavior:auto}.reveal,.reveal-l,.reveal-r,.rise{opacity:1;transform:none}.marquee-row{animation:mq-left 20s linear infinite!important}.marquee-row.reverse{animation:mq-right 28s linear infinite!important}}
+
+/* ===== Theme toggle + white theme + upgrades ===== */
+::selection{background:var(--sky);color:#fff}
+section[id]{scroll-margin-top:92px}
+body,header,.card,.book,.faq-item,.glass,.btn,.marquee,footer{transition:background-color .45s ease,color .45s ease,border-color .45s ease}
+.skip{position:absolute;left:-9999px;top:0;background:var(--royal);color:#fff;padding:12px 20px;border-radius:0 0 14px 0;font-weight:800;z-index:200}
+.skip:focus{left:0}
+.nav-actions{display:flex;align-items:center;gap:14px}
+.theme-toggle{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.38);color:var(--white);backdrop-filter:blur(24px);transition:transform .35s cubic-bezier(.34,1.56,.64,1),background .3s ease,color .3s ease}
+.theme-toggle:hover{transform:rotate(18deg) scale(1.07)}
+.theme-toggle svg{width:20px;height:20px}
+.theme-toggle .icon-moon{display:none}
+[data-theme="light"] .theme-toggle .icon-moon{display:block}
+[data-theme="light"] .theme-toggle .icon-sun{display:none}
+.logo .logo-light{display:none}
+[data-theme="light"] .logo .logo-light{display:block}
+[data-theme="light"] .logo .logo-dark{display:none}
+/* Alternate section rhythm (both themes) */
+#benefits,#templates,#rhythm,#voice,#join{background:rgba(255,255,255,.025)}
+/* Quiet footer — a whisper, both themes */
+footer{background:transparent;color:var(--muted);padding:44px 0 30px;border-top:1px solid rgba(255,255,255,.09)}
+.foot-grid{gap:32px;margin-bottom:30px}
+.foot-brand .logo img{width:30px;height:30px;border-radius:8px;opacity:.75}
+.foot-brand .wordmark{font-size:1rem;opacity:.8}
+.foot-brand .bydcm{font-size:.5rem;padding:3px 8px;opacity:.75}
+.foot-brand p{font-size:.88rem;margin-top:12px}
+footer h4{font-size:.72rem;color:var(--muted);opacity:.85;margin-bottom:12px}
+.foot-links{gap:8px}.foot-links a{font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:20px;font-size:.84rem}
+.foot-bottom a{color:var(--muted)}
+/* ---- WHITE / LIGHT THEME ---- */
+[data-theme="light"]{--body:rgba(10,18,54,.8);--muted:rgba(10,18,54,.64);--shadow:0 24px 55px rgba(7,28,92,.14)}
+[data-theme="light"] body{background-color:#FFFFFF;color:var(--ink);
+background-image:linear-gradient(rgba(22,66,200,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(22,66,200,.05) 1px,transparent 1px),radial-gradient(1000px 600px at 90% -5%,rgba(111,184,255,.28),transparent 60%),radial-gradient(820px 540px at -10% 22%,rgba(234,241,255,.95),transparent 62%)}
+[data-theme="light"] :focus-visible{outline-color:var(--royal)}
+[data-theme="light"] .eyebrow{color:var(--royal)}
+[data-theme="light"] header{background:rgba(255,255,255,.88);border-bottom:1px solid rgba(7,28,92,.09);box-shadow:0 8px 30px rgba(7,28,92,.06)}
+[data-theme="light"] .wordmark{color:var(--navy)}
+[data-theme="light"] .bydcm{color:var(--navy);background:var(--mist);border-color:rgba(22,66,200,.3)}
+[data-theme="light"] .nav-links a:hover{color:var(--navy)}
+[data-theme="light"] .nav-links a::after{background:var(--royal)}
+[data-theme="light"] .theme-toggle{background:var(--mist);border-color:rgba(22,66,200,.3);color:var(--navy)}
+[data-theme="light"] .btn-glass{background:#fff;border-color:rgba(22,66,200,.32);color:var(--navy);box-shadow:0 10px 26px rgba(7,28,92,.1)}
+[data-theme="light"] .btn-glass:hover{background:var(--mist)}
+[data-theme="light"] .btn-primary{box-shadow:0 12px 28px rgba(22,66,200,.32)}
+[data-theme="light"] .hero-proof{border-top-color:rgba(7,28,92,.12)}
+[data-theme="light"] .hero-proof strong{color:var(--navy)}
+[data-theme="light"] .hero-photo,[data-theme="light"] .join-photo{border-color:rgba(7,28,92,.1)}
+[data-theme="light"] .marquee{background:var(--grad);border-top:none;border-bottom:none;color:#fff;box-shadow:0 20px 44px rgba(7,28,92,.22)}
+[data-theme="light"] #benefits,[data-theme="light"] #templates,[data-theme="light"] #rhythm,[data-theme="light"] #voice,[data-theme="light"] #join{background:linear-gradient(180deg,rgba(234,241,255,.65),rgba(234,241,255,.25))}
+/* Solid white cards on light (Brand Book: no glass on light backgrounds) */
+[data-theme="light"] .glass:not(.terminal):not(.join-box){background:#FFFFFF;border:1px solid rgba(22,66,200,.14);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 18px 44px rgba(7,28,92,.1)}
+[data-theme="light"] .card,[data-theme="light"] .book,[data-theme="light"] .faq-item{background:#FFFFFF;border:1px solid rgba(22,66,200,.14);box-shadow:0 14px 36px rgba(7,28,92,.08)}
+[data-theme="light"] .card:hover,[data-theme="light"] .book:hover{background:#FFFFFF;box-shadow:0 26px 54px rgba(7,28,92,.16)}
+[data-theme="light"] .about-copy p strong{color:var(--navy)}
+[data-theme="light"] .value .n,[data-theme="light"] .benefit .n,[data-theme="light"] .step .n,[data-theme="light"] .pillar .num,[data-theme="light"] .book-body .tag,[data-theme="light"] .week-row .day{color:var(--royal)}
+[data-theme="light"] .pillar .cadence{color:var(--navy);background:var(--mist);border-color:rgba(47,120,240,.4)}
+[data-theme="light"] .slide,[data-theme="light"] .lib-banner,[data-theme="light"] .gallery figure{border-color:rgba(7,28,92,.1)}
+[data-theme="light"] .book-body li::before{color:var(--royal)}
+[data-theme="light"] .book-body .try{background:var(--mist);border-color:rgba(47,120,240,.35)}
+[data-theme="light"] .book-body .try strong{color:var(--royal)}
+[data-theme="light"] .week-row{border-bottom-color:rgba(7,28,92,.1)}
+[data-theme="light"] .panel.avoid .badge{background:var(--navy)}
+[data-theme="light"] .faq-btn{color:var(--ink)}
+[data-theme="light"] .faq-icon{background:var(--mist);color:var(--royal)}
+[data-theme="light"] .logo-panel{border-color:rgba(7,28,92,.12)}
+/* Gradient/dark islands keep light text in both themes */
+[data-theme="light"] .terminal,[data-theme="light"] .quote,[data-theme="light"] .cta,[data-theme="light"] .join-box,[data-theme="light"] .marquee,[data-theme="light"] .logo-panel.on-blue{--body:rgba(234,241,255,.88);--muted:rgba(234,241,255,.72)}
+[data-theme="light"] .quote,[data-theme="light"] .cta{color:#fff}
+[data-theme="light"] .join-box{color:#fff}
+[data-theme="light"] .join-box .eyebrow{color:var(--glow)}
+/* Quiet footer on white */
+[data-theme="light"] footer{border-top:1px solid rgba(7,28,92,.08)}
+[data-theme="light"] .foot-bottom{border-top-color:rgba(7,28,92,.07)}
+[data-theme="light"] footer .logo .logo-light{display:block}
+[data-theme="light"] footer .logo .logo-dark{display:none}
+[data-theme="light"] .foot-links a:hover{color:var(--navy)}
+@media(max-width:560px){.nav .bydcm{display:none}.wrap{padding:0 18px}.nav{gap:10px}.logo{gap:8px}.logo img{width:38px;height:38px}.wordmark{font-size:1.04rem}.bydcm{font-size:.5rem;padding:3px 7px;letter-spacing:.16em}.nav-actions{gap:9px}.theme-toggle{width:40px;height:40px}.nav .btn-primary{padding:10px 15px!important;font-size:.88rem}}
+@media(prefers-reduced-motion:reduce){.marquee-row{animation:mq-left 20s linear infinite!important}.marquee-row.reverse{animation:mq-right 28s linear infinite!important}}
+
 </style>
 </head>
 <body id="top">
+<a class="skip" href="#about">Skip to content</a>
 <header><div class="wrap nav">
-<a class="logo" href="#top" aria-label="MindLOOM home"><img src="images/logo.svg" alt="MindLOOM M. monogram" width="44" height="44"><span class="wordmark">M.indLOOM</span><span class="bydcm">BY DCM</span></a>
+<a class="logo" href="#top" aria-label="MindLOOM home"><img class="logo-dark" src="images/logo.svg" alt="MindLOOM M. monogram" width="44" height="44"><img class="logo-light" src="images/logo-blue.svg" alt="" aria-hidden="true" width="44" height="44"><span class="wordmark">M.indLOOM</span><span class="bydcm">BY DCM</span></a>
 <nav class="nav-links" aria-label="Main"><a href="#about">About</a><a href="#benefits">Benefits</a><a href="#pillars">What we do</a><a href="#books">Books</a><a href="#community">Community</a><a href="#faq">FAQ</a></nav>
-<a class="btn btn-primary" href="#join" style="padding:12px 24px">Join the Loom</a>
+<div class="nav-actions"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false" title="Switch theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M19.4 4.6l-1.7 1.7M6.3 17.7l-1.7 1.7"/></svg></button>
+<a class="btn btn-primary" href="#join" style="padding:12px 24px">Join the Loom</a></div>
 </div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid">
@@ -251,7 +335,7 @@ you.grow(); <span class="c">// as I grow</span></code></div>
 
 <section class="section" id="about"><div class="wrap">
 <div class="about-grid">
-<div class="photo reveal-l"><img src="images/manifesto.svg" alt="Young professionals in a lively group discussion, notebooks in hand" loading="lazy"></div>
+<div class="photo reveal-l"><img src="images/manifesto.svg" alt="Young professionals in a lively group discussion, notebooks in hand" loading="lazy" width="1200" height="900" decoding="async"></div>
 <div class="about-copy reveal-r">
 <span class="eyebrow">// 01 About — A loom for minds</span>
 <h2 style="font-size:clamp(2rem,4vw,2.9rem);margin:14px 0 20px">Nobody grows well alone. So we built a circle.</h2>
@@ -266,8 +350,8 @@ you.grow(); <span class="c">// as I grow</span></code></div>
 </ul>
 </div></div>
 <div class="split-cards">
-<article class="card reveal"><div class="photo"><img src="images/vision.svg" alt="Hands holding a young seedling in soil at sunrise" loading="lazy"></div><div class="card-body"><span class="eyebrow">Our vision</span><h3 style="margin-top:10px">Where we are going</h3><p>A community where every person's growth makes everyone else's growth easier. When you learn something here, you pass it on. When you struggle, you say so early, while it is still small.</p></div></article>
-<article class="card reveal"><div class="photo"><img src="images/mission.svg" alt="Friends laughing together while reading and discussing a book outdoors" loading="lazy"></div><div class="card-body"><span class="eyebrow">Our mission</span><h3 style="margin-top:10px">What we do every day</h3><p>To reshape minds through collective growth, one idea, one story and one conversation at a time. A daily Status deck, books we read together, honest habit tracking, and space for every member to contribute.</p></div></article>
+<article class="card reveal"><div class="photo"><img src="images/vision.svg" alt="Hands holding a young seedling in soil at sunrise" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="eyebrow">Our vision</span><h3 style="margin-top:10px">Where we are going</h3><p>A community where every person's growth makes everyone else's growth easier. When you learn something here, you pass it on. When you struggle, you say so early, while it is still small.</p></div></article>
+<article class="card reveal"><div class="photo"><img src="images/mission.svg" alt="Friends laughing together while reading and discussing a book outdoors" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="eyebrow">Our mission</span><h3 style="margin-top:10px">What we do every day</h3><p>To reshape minds through collective growth, one idea, one story and one conversation at a time. A daily Status deck, books we read together, honest habit tracking, and space for every member to contribute.</p></div></article>
 </div>
 <div class="values">
 <div class="value glass reveal"><span class="n">01</span><h3>Grow together</h3><p>Progress is shared. We celebrate learning out loud.</p></div>
@@ -292,10 +376,10 @@ you.grow(); <span class="c">// as I grow</span></code></div>
 <section class="section" id="pillars"><div class="wrap">
 <div class="sec-head reveal"><span class="eyebrow">// 03 What we do</span><h2>Four strands, woven into one fabric.</h2><p>Everything we post comes from one of four strands: what you think about, what you read, who you are around, and how honestly you look back.</p></div>
 <div class="grid-4">
-<article class="card pillar reveal"><div class="photo"><img src="images/pillar-insights.svg" alt="A young man writing notes during a workshop" loading="lazy"></div><div class="card-body"><span class="num">// 01</span><h3>Growth Insights</h3><p>One practical idea to use today. Hook, idea, example, action — your mind is a muscle, and this is today's rep.</p><span class="cadence">Daily</span></div></article>
-<article class="card pillar reveal"><div class="photo"><img src="images/pillar-books.svg" alt="Hands holding an open book beside a cup of coffee" loading="lazy"></div><div class="card-body"><span class="num">// 02</span><h3>Books that Shape the Mind</h3><p>Books worth the time. Title and author, three takeaways, and one line to try — every author credited, every time.</p><span class="cadence">1–2 a week</span></div></article>
-<article class="card pillar reveal"><div class="photo"><img src="images/pillar-community.svg" alt="Members talking and laughing together in a group discussion" loading="lazy"></div><div class="card-body"><span class="num">// 03</span><h3>Community Activity</h3><p>Where learning becomes shared. Polls, reflection prompts, challenges and member shares — with consent, always.</p><span class="cadence">2–3 a week</span></div></article>
-<article class="card pillar reveal"><div class="photo"><img src="images/pillar-habits.svg" alt="A calm morning routine by a bright window at sunrise" loading="lazy"></div><div class="card-body"><span class="num">// 04</span><h3>Reflection</h3><p>A slower slide. One honest question about your week, your habits or your direction — and space to answer truthfully.</p><span class="cadence">Weekly</span></div></article>
+<article class="card pillar reveal"><div class="photo"><img src="images/pillar-insights.svg" alt="A young man writing notes during a workshop" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 01</span><h3>Growth Insights</h3><p>One practical idea to use today. Hook, idea, example, action — your mind is a muscle, and this is today's rep.</p><span class="cadence">Daily</span></div></article>
+<article class="card pillar reveal"><div class="photo"><img src="images/pillar-books.svg" alt="Hands holding an open book beside a cup of coffee" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 02</span><h3>Books that Shape the Mind</h3><p>Books worth the time. Title and author, three takeaways, and one line to try — every author credited, every time.</p><span class="cadence">1–2 a week</span></div></article>
+<article class="card pillar reveal"><div class="photo"><img src="images/pillar-community.svg" alt="Members talking and laughing together in a group discussion" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 03</span><h3>Community Activity</h3><p>Where learning becomes shared. Polls, reflection prompts, challenges and member shares — with consent, always.</p><span class="cadence">2–3 a week</span></div></article>
+<article class="card pillar reveal"><div class="photo"><img src="images/pillar-habits.svg" alt="A calm morning routine by a bright window at sunrise" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 04</span><h3>Reflection</h3><p>A slower slide. One honest question about your week, your habits or your direction — and space to answer truthfully.</p><span class="cadence">Weekly</span></div></article>
 </div>
 </div></section>
 
@@ -307,21 +391,21 @@ you.grow(); <span class="c">// as I grow</span></code></div>
 <section class="section" id="templates"><div class="wrap">
 <div class="sec-head reveal"><span class="eyebrow">// 05 Templates</span><h2>Four frames. Same bones, different strand.</h2><p>Every slide we post starts from one of four templates, so you always know what kind of idea you are looking at before you read a word.</p></div>
 <div class="deck">
-<figure class="reveal"><div class="photo"><img src="images/template-insight.svg" alt="Insight template — a portrait with the word Insight" loading="lazy"></div><figcaption><h3>Insight</h3><p>Hook, idea, example, action. The backbone of the daily deck — the slide most members save.</p></figcaption></figure>
-<figure class="reveal"><div class="photo"><img src="images/template-book.svg" alt="Book template — hands reading an open book" loading="lazy"></div><figcaption><h3>Book</h3><p>Cover, three takeaways, one line to try. Title and author credited on every post.</p></figcaption></figure>
-<figure class="reveal"><div class="photo"><img src="images/template-reflection.svg" alt="Reflection template — a woman reading quietly by a window" loading="lazy"></div><figcaption><h3>Reflection</h3><p>One honest question about your week — and space to answer it truthfully before Monday comes.</p></figcaption></figure>
-<figure class="reveal"><div class="photo"><img src="images/template-community.svg" alt="Community template — friends learning and laughing together" loading="lazy"></div><figcaption><h3>Community</h3><p>Prompt, poll or share, with thanks. Proof that ordinary people in this circle are actually changing.</p></figcaption></figure>
+<figure class="reveal"><div class="photo"><img src="images/template-insight.svg" alt="Insight template — a portrait with the word Insight" loading="lazy" width="720" height="1280" decoding="async"></div><figcaption><h3>Insight</h3><p>Hook, idea, example, action. The backbone of the daily deck — the slide most members save.</p></figcaption></figure>
+<figure class="reveal"><div class="photo"><img src="images/template-book.svg" alt="Book template — hands reading an open book" loading="lazy" width="720" height="1280" decoding="async"></div><figcaption><h3>Book</h3><p>Cover, three takeaways, one line to try. Title and author credited on every post.</p></figcaption></figure>
+<figure class="reveal"><div class="photo"><img src="images/template-reflection.svg" alt="Reflection template — a woman reading quietly by a window" loading="lazy" width="720" height="1280" decoding="async"></div><figcaption><h3>Reflection</h3><p>One honest question about your week — and space to answer it truthfully before Monday comes.</p></figcaption></figure>
+<figure class="reveal"><div class="photo"><img src="images/template-community.svg" alt="Community template — friends learning and laughing together" loading="lazy" width="720" height="1280" decoding="async"></div><figcaption><h3>Community</h3><p>Prompt, poll or share, with thanks. Proof that ordinary people in this circle are actually changing.</p></figcaption></figure>
 </div>
 </div></section>
 
 <section class="section" id="books"><div class="wrap">
 <div class="sec-head reveal"><span class="eyebrow">// 06 The library</span><h2>Books on the table right now.</h2><p>We keep the list short on purpose. Four books, read slowly, discussed honestly — three takeaways each, and one line to try.</p></div>
-<div class="lib-banner reveal"><img src="images/library-banner.svg" alt="Tall library shelves filled with books" loading="lazy"></div>
+<div class="lib-banner reveal"><img src="images/library-banner.svg" alt="Tall library shelves filled with books" loading="lazy" width="1600" height="800" decoding="async"></div>
 <div class="books">
-<article class="book reveal"><div class="photo"><img src="images/book-atomic-habits.svg" alt="Original cover design for Atomic Habits by James Clear" loading="lazy"></div><div class="book-body"><span class="tag">Habits</span><h3>Atomic Habits</h3><p class="author">James Clear</p><p>The book behind most of our habit slides. Tiny changes compound: improve by one percent a day and the maths does the heavy lifting.</p><ul><li>Identity first, then systems, then goals.</li><li>Make it obvious, attractive, easy, satisfying.</li><li>Fix the environment before blaming willpower.</li></ul><div class="try"><strong>One line to try:</strong> pick one two-minute habit and attach it to something you already do every day.</div></div></article>
-<article class="book reveal"><div class="photo"><img src="images/book-deep-work.svg" alt="Original cover design for Deep Work by Cal Newport" loading="lazy"></div><div class="book-body"><span class="tag">Focus</span><h3>Deep Work</h3><p class="author">Cal Newport</p><p>Newport makes the case for long, undistracted stretches of real work — and shows how rare they have become.</p><ul><li>Attention is the rarest resource you own.</li><li>Rituals beat motivation for hard work.</li><li>Shallow work expands unless you fence it.</li></ul><div class="try"><strong>One line to try:</strong> give tomorrow's hardest task the first ninety minutes, phone in another room.</div></div></article>
-<article class="book reveal"><div class="photo"><img src="images/book-mindset.svg" alt="Original cover design for Mindset by Carol S. Dweck" loading="lazy"></div><div class="book-body"><span class="tag">Mindset</span><h3>Mindset</h3><p class="author">Carol S. Dweck</p><p>Dweck's research explains why some people fold at the first failure and others treat it as information.</p><ul><li>Ability grows with effort and strategy.</li><li>Failure is data, not a verdict.</li><li>Praise the process, not the person.</li></ul><div class="try"><strong>One line to try:</strong> add the word "yet" to one sentence you keep saying about yourself.</div></div></article>
-<article class="book reveal"><div class="photo"><img src="images/book-alchemist.svg" alt="Original cover design for The Alchemist by Paulo Coelho" loading="lazy"></div><div class="book-body"><span class="tag">Purpose</span><h3>The Alchemist</h3><p class="author">Paulo Coelho</p><p>A short novel about a shepherd who leaves home to chase a dream and learns to read the signs along the way.</p><ul><li>Your legend is worth naming out loud.</li><li>Obstacles are part of the route, not a detour.</li><li>The journey teaches what the treasure cannot.</li></ul><div class="try"><strong>One line to try:</strong> write down your "legend" in one sentence. Keep it where you will see it daily.</div></div></article>
+<article class="book reveal"><div class="photo"><img src="images/book-atomic-habits.svg" alt="Original cover design for Atomic Habits by James Clear" loading="lazy" width="640" height="960" decoding="async"></div><div class="book-body"><span class="tag">Habits</span><h3>Atomic Habits</h3><p class="author">James Clear</p><p>The book behind most of our habit slides. Tiny changes compound: improve by one percent a day and the maths does the heavy lifting.</p><ul><li>Identity first, then systems, then goals.</li><li>Make it obvious, attractive, easy, satisfying.</li><li>Fix the environment before blaming willpower.</li></ul><div class="try"><strong>One line to try:</strong> pick one two-minute habit and attach it to something you already do every day.</div></div></article>
+<article class="book reveal"><div class="photo"><img src="images/book-deep-work.svg" alt="Original cover design for Deep Work by Cal Newport" loading="lazy" width="640" height="960" decoding="async"></div><div class="book-body"><span class="tag">Focus</span><h3>Deep Work</h3><p class="author">Cal Newport</p><p>Newport makes the case for long, undistracted stretches of real work — and shows how rare they have become.</p><ul><li>Attention is the rarest resource you own.</li><li>Rituals beat motivation for hard work.</li><li>Shallow work expands unless you fence it.</li></ul><div class="try"><strong>One line to try:</strong> give tomorrow's hardest task the first ninety minutes, phone in another room.</div></div></article>
+<article class="book reveal"><div class="photo"><img src="images/book-mindset.svg" alt="Original cover design for Mindset by Carol S. Dweck" loading="lazy" width="640" height="960" decoding="async"></div><div class="book-body"><span class="tag">Mindset</span><h3>Mindset</h3><p class="author">Carol S. Dweck</p><p>Dweck's research explains why some people fold at the first failure and others treat it as information.</p><ul><li>Ability grows with effort and strategy.</li><li>Failure is data, not a verdict.</li><li>Praise the process, not the person.</li></ul><div class="try"><strong>One line to try:</strong> add the word "yet" to one sentence you keep saying about yourself.</div></div></article>
+<article class="book reveal"><div class="photo"><img src="images/book-alchemist.svg" alt="Original cover design for The Alchemist by Paulo Coelho" loading="lazy" width="640" height="960" decoding="async"></div><div class="book-body"><span class="tag">Purpose</span><h3>The Alchemist</h3><p class="author">Paulo Coelho</p><p>A short novel about a shepherd who leaves home to chase a dream and learns to read the signs along the way.</p><ul><li>Your legend is worth naming out loud.</li><li>Obstacles are part of the route, not a detour.</li><li>The journey teaches what the treasure cannot.</li></ul><div class="try"><strong>One line to try:</strong> write down your "legend" in one sentence. Keep it where you will see it daily.</div></div></article>
 </div>
 <p class="credit-note reveal">Cover designs above are original MindLOOM artwork. The books and the ideas in them belong to their authors — we credit them every time we share.</p>
 </div></section>
@@ -329,7 +413,7 @@ you.grow(); <span class="c">// as I grow</span></code></div>
 <section class="section" id="rhythm"><div class="wrap">
 <div class="sec-head reveal"><span class="eyebrow">// 07 Weekly rhythm</span><h2>What a week in the Loom looks like.</h2><p>Consistency beats intensity. The week has a shape so you always know what is coming, and each day asks something small and specific of you.</p></div>
 <div class="weekly-grid">
-<div class="photo reveal-l"><img src="images/weekly-rhythm.svg" alt="A weekly planner, pen and coffee on a clean desk" loading="lazy"></div>
+<div class="photo reveal-l"><img src="images/weekly-rhythm.svg" alt="A weekly planner, pen and coffee on a clean desk" loading="lazy" width="1000" height="1250" decoding="async"></div>
 <div class="week-list reveal-r">
 <div class="week-row"><span class="day">MONDAY</span><div><h3>Insight of the Day</h3><p>Start the week with one clear idea. You pick the single outcome that would make this week a win.</p></div></div>
 <div class="week-row"><span class="day">TUESDAY</span><div><h3>Book Lens</h3><p>One book, three takeaways. The best idea from the book on our table, author credited, one line worth copying.</p></div></div>
@@ -426,7 +510,7 @@ you.grow(); <span class="c">// as I grow</span></code></div>
 <div class="step glass reveal"><div class="n">03</div><h3>Grow together</h3><p>Learn alongside the community, share what you pick up, and keep going.</p></div>
 </div>
 <div class="join-grid">
-<div class="join-photo reveal-l"><img src="images/join-loom.svg" alt="A young woman smiling at her phone in a bright café" loading="lazy"></div>
+<div class="join-photo reveal-l"><img src="images/join-loom.svg" alt="A young woman smiling at her phone in a bright café" loading="lazy" width="1000" height="1250" decoding="async"></div>
 <div class="join-box glass reveal-r">
 <span class="eyebrow">// Join the Loom</span>
 <h2>Tell us who you are.</h2>
@@ -466,7 +550,7 @@ you.grow(); <span class="c">// as I grow</span></code></div>
 <footer><div class="wrap">
 <div class="foot-grid">
 <div class="foot-brand">
-<a class="logo" href="#top"><img src="images/logo.svg" alt="MindLOOM M. monogram" width="46" height="46"><span class="wordmark">M.indLOOM</span><span class="bydcm">BY DCM</span></a>
+<a class="logo" href="#top" aria-label="MindLOOM home"><img class="logo-dark" src="images/logo.svg" alt="MindLOOM M. monogram" width="30" height="30"><img class="logo-light" src="images/logo-blue.svg" alt="" aria-hidden="true" width="30" height="30"><span class="wordmark">M.indLOOM</span><span class="bydcm">BY DCM</span></a>
 <p>MindLOOM by DCM — reshaping minds through collective growth, one idea, one story and one conversation at a time, every day on WhatsApp Status.</p>
 </div>
 <div><h4>Explore</h4><ul class="foot-links"><li><a href="#about">About</a></li><li><a href="#benefits">Benefits</a></li><li><a href="#pillars">What we do</a></li><li><a href="#books">The library</a></li><li><a href="#community">Community</a></li></ul></div>
@@ -494,15 +578,15 @@ document.getElementById('slides-row').innerHTML=slides.map(s=>'<div class="slide
 
 // Gallery
 const gallery=[
-['images/photo-1.svg','Learning out loud, together'],
-['images/photo-2.svg','Books that shape the mind'],
-['images/gallery-notes.svg','Notes from the circle'],
-['images/photo-4.svg','One conversation at a time'],
-['images/photo-5.svg','Small and daily'],
-['images/photo-6.svg','Grow together'],
-['images/gallery-reading.svg','The reading circle']
+['images/photo-1.svg','Learning out loud, together',1125],
+['images/photo-2.svg','Books that shape the mind',900],
+['images/gallery-notes.svg','Notes from the circle',1125],
+['images/photo-4.svg','One conversation at a time',1125],
+['images/photo-5.svg','Small and daily',900],
+['images/photo-6.svg','Grow together',1125],
+['images/gallery-reading.svg','The reading circle',900]
 ];
-document.getElementById('gallery').innerHTML=gallery.map(g=>'<figure><img src="'+g[0]+'" alt="'+g[1]+'" loading="lazy"><figcaption>// '+g[1]+'</figcaption></figure>').join('');
+document.getElementById('gallery').innerHTML=gallery.map(g=>'<figure><img src="'+g[0]+'" alt="'+g[1]+'" width="900" height="'+g[2]+'" loading="lazy" decoding="async"><figcaption>// '+g[1]+'</figcaption></figure>').join('');
 
 // FAQ
 const faqs=[
@@ -561,6 +645,31 @@ document.getElementById('join-form').addEventListener('submit',e=>{
 });
 
 document.getElementById('year').textContent=new Date().getFullYear();
+
+// Theme toggle — white theme is back, dark navy kept. Persisted, respects system on first visit.
+(function(){
+  var btn=document.getElementById('theme-toggle');
+  function apply(t){
+    document.documentElement.setAttribute('data-theme',t);
+    var m=document.getElementById('theme-color');
+    if(m)m.setAttribute('content',t==='light'?'#FFFFFF':'#071C5C');
+    if(btn){btn.setAttribute('aria-pressed',t==='light'?'true':'false');
+      btn.setAttribute('aria-label',t==='light'?'Switch to dark theme':'Switch to white theme');}
+  }
+  apply(document.documentElement.getAttribute('data-theme')||'dark');
+  if(btn)btn.addEventListener('click',function(){
+    var next=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';
+    apply(next);
+    try{localStorage.setItem('mindloom-theme',next)}catch(e){}
+  });
+  if(window.matchMedia){
+    var mq=matchMedia('(prefers-color-scheme: light)');
+    var onChange=function(e){var saved=null;try{saved=localStorage.getItem('mindloom-theme')}catch(err){}
+      if(saved!=='light'&&saved!=='dark')apply(e.matches?'light':'dark');};
+    if(mq.addEventListener)mq.addEventListener('change',onChange);
+  }
+})();
+
 </script>
 </body>
 </html>
