@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="MindLOOM by DCM — Learn as I learn. Grow as I grow.">
 <meta property="og:description" content="A community for people who grow better together — one clear idea at a time. Join The Loom.">
-<meta property="og:image" content="https://mindloom-sand.vercel.app/images/og-image.svg">
+<meta property="og:image" content="https://mindloom.us.ci/images/og-image.svg">
 <meta property="og:url" content="https://mindloom-sand.vercel.app">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="images/mindloom-logo.svg">
@@ -374,12 +374,31 @@ footer{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 .fab{background:var(--grad);box-shadow:0 16px 36px rgba(22,66,200,.42)}
 .join-simple{max-width:760px}
 @media(max-width:520px){.logo img{height:34px}.benefits,.values{grid-template-columns:1fr}}
+
+/* Polish: official logo image + design */
+.logo-official img{width:104px;height:58px;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.28);box-shadow:0 10px 28px rgba(7,28,92,.38);display:block}
+[data-theme="light"] .logo-official img{border-color:rgba(7,28,92,.16)}
+.hero-logo{width:min(300px,72vw);height:auto;border-radius:22px;border:1px solid rgba(255,255,255,.3);box-shadow:0 24px 60px rgba(7,28,92,.45);display:block;margin-bottom:26px}
+.foot-logo img{width:150px;height:84px;object-fit:cover;border-radius:16px;opacity:.92}
+.hero h1{letter-spacing:-.02em;line-height:1.04}
+.card,.benefit,.value,.faq-item,.join-box{border-radius:26px}
+.card{overflow:hidden;transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-6px)}
+.card .photo img,.about-grid .photo img,.join-photo img{transition:transform .8s ease}
+.card:hover .photo img{transform:scale(1.05)}
+.btn{transition:transform .25s ease,box-shadow .25s ease}
+.btn:hover{transform:translateY(-2px)}
+.sec-head h2{letter-spacing:-.015em}
+@media(max-width:820px){.hero-logo{width:min(260px,70vw)}}
+@media(max-width:560px){.logo-official img{width:84px;height:47px;border-radius:11px}.nav-links{display:none}}
+@media(max-width:400px){.logo-official img{width:76px;height:43px}}
+@media(max-width:340px){.logo-official img{width:68px;height:38px}}
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#about">Skip to content</a>
 <header><div class="wrap nav">
-<a class="logo" href="#top" aria-label="MindLOOM home"><img class="logo-dark" src="images/mindloom-wordmark-white.svg" alt="MindLOOM by DCM" width="158" height="42"><img class="logo-light" src="images/mindloom-wordmark-blue.svg" alt="" aria-hidden="true" width="158" height="42"></a>
+<a class="logo logo-official" href="#top" aria-label="MindLOOM home"><img src="images/mindloom-logo.svg" alt="MindLOOM by DCM official logo" width="2400" height="1350"></a>
 <nav class="nav-links" aria-label="Main"><a href="#about">About</a><a href="#benefits">Benefits</a><a href="#pillars">What we do</a><a href="#faq">FAQ</a></nav>
 <div class="nav-actions"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false" title="Switch theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M19.4 4.6l-1.7 1.7M6.3 17.7l-1.7 1.7"/></svg></button>
 <a class="btn btn-primary" href="https://forms.gle/EyPWGPKaAdBmk7UU8" target="_blank" rel="noopener" style="padding:12px 24px">Join The Loom</a></div>
@@ -387,6 +406,7 @@ footer{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <main>
 <section class="hero"><div class="wrap hero-grid">
 <div>
+<img class="hero-logo rise d1" src="images/mindloom-logo.svg" alt="MindLOOM by DCM" width="2400" height="1350">
 <span class="eyebrow rise d1">&gt; Collective growth, online</span>
 <h1 class="rise d2">Learn as I learn. Grow as I grow.</h1>
 <p class="lead rise d3">MindLOOM by DCM is a community for people who grow better together. Fresh ideas, shared progress, and a circle that keeps you moving.</p>
@@ -403,7 +423,7 @@ footer{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 
 <section class="section" id="about"><div class="wrap">
 <div class="about-grid">
-<div class="photo reveal-l"><img src="images/manifesto.svg" alt="Young professionals in a lively group discussion, notebooks in hand" loading="lazy" width="1200" height="900" decoding="async"></div>
+<div class="photo reveal-l"><img src="images/manifesto.svg" alt="A young woman journaling thoughtfully by a window" loading="lazy" width="1200" height="900" decoding="async"></div>
 <div class="about-copy reveal-r">
 <span class="eyebrow">// 01 About</span>
 <h2 style="font-size:clamp(2rem,4vw,2.9rem);margin:14px 0 20px">A loom for minds.</h2>
@@ -429,17 +449,17 @@ footer{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <section class="section" id="pillars"><div class="wrap">
 <div class="sec-head reveal"><span class="eyebrow">// 03 What we do</span><h2>Four strands, woven into one fabric.</h2><p>What you think, read, share — and how honestly you look back.</p></div>
 <div class="grid-4">
-<article class="card pillar reveal"><div class="photo"><img src="images/pillar-insights.svg" alt="A young woman writing insight notes during a workshop" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 01</span><h3>Growth Insights</h3><p>One practical idea: hook, idea, example, action.</p></div></article>
-<article class="card pillar reveal"><div class="photo"><img src="images/pillar-books.svg" alt="Hands holding an open book beside a cup of coffee" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 02</span><h3>Books that Shape the Mind</h3><p>Three takeaways and one line to try. Authors always credited.</p></div></article>
-<article class="card pillar reveal"><div class="photo"><img src="images/pillar-community.svg" alt="Members talking and laughing together in a group discussion" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 03</span><h3>Community Activity</h3><p>Polls, prompts, challenges and member shares — with consent.</p></div></article>
-<article class="card pillar reveal"><div class="photo"><img src="images/pillar-habits.svg" alt="A calm morning routine by a bright window at sunrise" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 04</span><h3>Reflection</h3><p>One honest question about your week. Answer truthfully.</p></div></article>
+<article class="card pillar reveal"><div class="photo"><img src="images/pillar-insights.svg" alt="A young man writing ideas on sticky notes on a glass wall" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 01</span><h3>Growth Insights</h3><p>One practical idea: hook, idea, example, action.</p></div></article>
+<article class="card pillar reveal"><div class="photo"><img src="images/pillar-books.svg" alt="Friends in a book discussion circle holding plain books" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 02</span><h3>Books that Shape the Mind</h3><p>Three takeaways and one line to try. Authors always credited.</p></div></article>
+<article class="card pillar reveal"><div class="photo"><img src="images/pillar-community.svg" alt="A community learning circle talking and laughing outdoors" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 03</span><h3>Community Activity</h3><p>Polls, prompts, challenges and member shares — with consent.</p></div></article>
+<article class="card pillar reveal"><div class="photo"><img src="images/pillar-habits.svg" alt="A young woman checking her habit planner with coffee at sunrise" loading="lazy" width="1000" height="750" decoding="async"></div><div class="card-body"><span class="num">// 04</span><h3>Reflection</h3><p>One honest question about your week. Answer truthfully.</p></div></article>
 </div>
 </div></section>
 
 
 <section class="section" id="join"><div class="wrap">
 <div class="join-grid">
-<div class="join-photo reveal-l"><img src="images/join-loom.svg" alt="A young woman smiling while learning in a bright café" loading="lazy" width="1000" height="1250" decoding="async"></div>
+<div class="join-photo reveal-l"><img src="images/join-loom.svg" alt="A welcoming young person stepping through a bright doorway" loading="lazy" width="1000" height="1250" decoding="async"></div>
 <div class="join-box glass reveal-r join-simple">
 <span class="eyebrow">// Join</span>
 <h2>Your thread starts here.</h2>
@@ -458,7 +478,7 @@ footer{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 
 <footer><div class="wrap">
 <div class="foot-simple">
-<a class="logo" href="#top" aria-label="MindLOOM home"><img class="logo-dark" src="images/mindloom-wordmark-white.svg" alt="MindLOOM by DCM" width="112" height="30"><img class="logo-light" src="images/mindloom-wordmark-blue.svg" alt="" aria-hidden="true" width="112" height="30"></a>
+<a class="logo logo-official foot-logo" href="#top" aria-label="MindLOOM home"><img src="images/mindloom-logo.svg" alt="MindLOOM by DCM official logo" width="2400" height="1350" loading="lazy"></a>
 <p>Learn as I learn. Grow as I grow.</p>
 <p>© <span id="year"></span> MindLOOM by DCM</p>
 <a class="foot-ig" href="https://www.instagram.com/mind_loombydcm" target="_blank" rel="noopener">Instagram</a>
